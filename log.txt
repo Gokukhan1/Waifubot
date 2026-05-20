@@ -1,0 +1,91 @@
+[18-Apr-25 10:57:59 - INFO] - TEAMZYRO.modules - Modules to load: ['check', 'rarity', 'balance', 'gen', 'ping', 'inlinequery', 'sell', 'top', 'stfind', 'word', 'kiss', 'eval', 'hclaim', 'leaderboard', 'tr', 'send', 'q', 'reels', 'sips', 'sticker', 'stat', 'reqchara', 'give', 'valentine', 'start', 'jackpot', 'joinlog', 'massage', 'bc', 'fav', 'mongobg', 'zyro', 'logo', 'upload', 'guess', 'expired', 'harem', 'reqchar', 'update', 'upscale', 'sudo', 'rank', 'run']
+[18-Apr-25 10:57:59 - INFO] - TEAMZYRO.modules - 𝐀𝐥𝐥 𝐅𝐞𝐚𝐭𝐮𝐫𝐞𝐬 𝐋𝐨𝐚𝐝𝐞𝐝 𝐁𝐚𝐛𝐲🥳...
+[18-Apr-25 10:58:05 - ERROR] - pyrogram.dispatcher - Peer id invalid: -1002309742084
+Traceback (most recent call last):
+  File "/home/codespace/.python/current/lib/python3.12/site-packages/pyrogram/methods/advanced/resolve_peer.py", line 62, in resolve_peer
+    return await self.storage.get_peer_by_id(peer_id)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/codespace/.python/current/lib/python3.12/site-packages/pyrogram/storage/sqlite_storage.py", line 142, in get_peer_by_id
+    raise KeyError(f"ID not found: {peer_id}")
+KeyError: 'ID not found: -1002309742084'
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/home/codespace/.python/current/lib/python3.12/site-packages/pyrogram/dispatcher.py", line 240, in handler_worker
+    await handler.callback(self.client, *args)
+  File "/workspaces/ZYROWAIFU/TEAMZYRO/modules/start.py", line 63, in start_command
+    await app.send_message(
+  File "/home/codespace/.python/current/lib/python3.12/site-packages/pyrogram/methods/messages/send_message.py", line 128, in send_message
+    peer=await self.resolve_peer(chat_id),
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/codespace/.python/current/lib/python3.12/site-packages/pyrogram/methods/advanced/resolve_peer.py", line 89, in resolve_peer
+    peer_type = utils.get_peer_type(peer_id)
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/codespace/.python/current/lib/python3.12/site-packages/pyrogram/utils.py", line 246, in get_peer_type
+    raise ValueError(f"Peer id invalid: {peer_id}")
+ValueError: Peer id invalid: -1002309742084
+[18-Apr-25 11:01:21 - ERROR] - pyrogram.dispatcher - Peer id invalid: -1002309742084
+Traceback (most recent call last):
+  File "/home/codespace/.python/current/lib/python3.12/site-packages/pyrogram/methods/advanced/resolve_peer.py", line 62, in resolve_peer
+    return await self.storage.get_peer_by_id(peer_id)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/codespace/.python/current/lib/python3.12/site-packages/pyrogram/storage/sqlite_storage.py", line 142, in get_peer_by_id
+    raise KeyError(f"ID not found: {peer_id}")
+KeyError: 'ID not found: -1002309742084'
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/home/codespace/.python/current/lib/python3.12/site-packages/pyrogram/dispatcher.py", line 240, in handler_worker
+    await handler.callback(self.client, *args)
+  File "/workspaces/ZYROWAIFU/TEAMZYRO/modules/joinlog.py", line 32, in on_new_chat_members
+    await send_log_message(GLOG, log_message)
+  File "/workspaces/ZYROWAIFU/TEAMZYRO/modules/joinlog.py", line 9, in send_log_message
+    await app.send_message(chat_id=chat_id, text=message)
+  File "/home/codespace/.python/current/lib/python3.12/site-packages/pyrogram/methods/messages/send_message.py", line 128, in send_message
+    peer=await self.resolve_peer(chat_id),
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/codespace/.python/current/lib/python3.12/site-packages/pyrogram/methods/advanced/resolve_peer.py", line 89, in resolve_peer
+    peer_type = utils.get_peer_type(peer_id)
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/codespace/.python/current/lib/python3.12/site-packages/pyrogram/utils.py", line 246, in get_peer_type
+    raise ValueError(f"Peer id invalid: {peer_id}")
+ValueError: Peer id invalid: -1002309742084
+[18-Apr-25 11:02:01 - INFO] - TEAMZYRO.modules - Modules to load: ['check', 'rarity', 'balance', 'gen', 'ping', 'inlinequery', 'sell', 'top', 'stfind', 'word', 'kiss', 'eval', 'hclaim', 'leaderboard', 'tr', 'send', 'q', 'reels', 'sips', 'sticker', 'stat', 'reqchara', 'give', 'valentine', 'start', 'jackpot', 'joinlog', 'massage', 'bc', 'fav', 'mongobg', 'zyro', 'logo', 'upload', 'guess', 'expired', 'harem', 'reqchar', 'update', 'upscale', 'sudo', 'rank', 'run']
+[18-Apr-25 11:02:01 - INFO] - TEAMZYRO.modules - 𝐀𝐥𝐥 𝐅𝐞𝐚𝐭𝐮𝐫𝐞𝐬 𝐋𝐨𝐚𝐝𝐞𝐝 𝐁𝐚𝐛𝐲🥳...
+[18-Apr-25 11:09:30 - INFO] - TEAMZYRO.modules - Modules to load: ['check', 'rarity', 'balance', 'gen', 'ping', 'inlinequery', 'sell', 'top', 'stfind', 'word', 'kiss', 'eval', 'hclaim', 'leaderboard', 'tr', 'send', 'q', 'reels', 'sips', 'sticker', 'stat', 'reqchara', 'give', 'valentine', 'start', 'jackpot', 'joinlog', 'massage', 'bc', 'fav', 'mongobg', 'zyro', 'logo', 'upload', 'guess', 'expired', 'harem', 'reqchar', 'update', 'upscale', 'sudo', 'rank', 'run']
+[18-Apr-25 11:10:35 - INFO] - TEAMZYRO.modules - Modules to load: ['check', 'rarity', 'balance', 'gen', 'ping', 'inlinequery', 'sell', 'top', 'stfind', 'word', 'kiss', 'eval', 'hclaim', 'leaderboard', 'tr', 'send', 'q', 'reels', 'sips', 'sticker', 'stat', 'reqchara', 'give', 'valentine', 'start', 'jackpot', 'joinlog', 'massage', 'bc', 'fav', 'mongobg', 'zyro', 'logo', 'upload', 'guess', 'expired', 'harem', 'reqchar', 'update', 'upscale', 'sudo', 'rank', 'run']
+[18-Apr-25 11:11:11 - INFO] - TEAMZYRO.modules - Modules to load: ['check', 'rarity', 'balance', 'gen', 'ping', 'inlinequery', 'sell', 'top', 'stfind', 'word', 'kiss', 'eval', 'hclaim', 'leaderboard', 'tr', 'send', 'q', 'reels', 'sips', 'sticker', 'stat', 'reqchara', 'give', 'valentine', 'start', 'jackpot', 'joinlog', 'massage', 'bc', 'fav', 'mongobg', 'zyro', 'logo', 'upload', 'guess', 'expired', 'harem', 'reqchar', 'update', 'upscale', 'sudo', 'rank', 'run']
+[18-Apr-25 11:11:11 - INFO] - TEAMZYRO.modules - 𝐀𝐥𝐥 𝐅𝐞𝐚𝐭𝐮𝐫𝐞𝐬 𝐋𝐨𝐚𝐝𝐞𝐝 𝐁𝐚𝐛𝐲🥳...
+[18-Apr-25 11:20:55 - INFO] - TEAMZYRO.modules - Modules to load: ['check', 'rarity', 'balance', 'gen', 'ping', 'inlinequery', 'sell', 'top', 'stfind', 'word', 'kiss', 'eval', 'hclaim', 'leaderboard', 'tr', 'send', 'q', 'reels', 'sips', 'sticker', 'stat', 'reqchara', 'valentine', 'start', 'jackpot', 'joinlog', 'massage', 'bc', 'fav', 'mongobg', 'zyro', 'logo', 'upload', 'guess', 'expired', 'harem', 'reqchar', 'update', 'upscale', 'sudo', 'rank', 'run']
+[18-Apr-25 11:20:55 - INFO] - TEAMZYRO.modules - 𝐀𝐥𝐥 𝐅𝐞𝐚𝐭𝐮𝐫𝐞𝐬 𝐋𝐨𝐚𝐝𝐞𝐝 𝐁𝐚𝐛𝐲🥳...
+[18-Apr-25 11:21:03 - ERROR] - pyrogram.dispatcher - 'NoneType' object has no attribute 'get'
+Traceback (most recent call last):
+  File "/home/codespace/.python/current/lib/python3.12/site-packages/pyrogram/dispatcher.py", line 240, in handler_worker
+    await handler.callback(self.client, *args)
+  File "/workspaces/ZYROWAIFU/TEAMZYRO/modules/balance.py", line 13, in balance
+    user_balance, user_tokens = await get_balance(user_id)
+                                ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspaces/ZYROWAIFU/TEAMZYRO/modules/balance.py", line 8, in get_balance
+    return user_data.get('balance', 0), user_data.get('tokens', 0) if user_data else (0, 0)
+           ^^^^^^^^^^^^^
+AttributeError: 'NoneType' object has no attribute 'get'
+[18-Apr-25 11:21:36 - INFO] - TEAMZYRO.modules - Modules to load: ['check', 'rarity', 'balance', 'gen', 'ping', 'inlinequery', 'sell', 'top', 'stfind', 'word', 'kiss', 'eval', 'hclaim', 'leaderboard', 'tr', 'send', 'q', 'reels', 'sips', 'sticker', 'stat', 'reqchara', 'valentine', 'start', 'jackpot', 'joinlog', 'massage', 'bc', 'fav', 'mongobg', 'zyro', 'logo', 'upload', 'guess', 'expired', 'harem', 'reqchar', 'update', 'upscale', 'sudo', 'rank', 'run']
+[18-Apr-25 11:21:36 - INFO] - TEAMZYRO.modules - 𝐀𝐥𝐥 𝐅𝐞𝐚𝐭𝐮𝐫𝐞𝐬 𝐋𝐨𝐚𝐝𝐞𝐝 𝐁𝐚𝐛𝐲🥳...
+[18-Apr-25 11:22:04 - INFO] - TEAMZYRO.modules - Modules to load: ['check', 'rarity', 'balance', 'gen', 'ping', 'inlinequery', 'sell', 'top', 'stfind', 'word', 'kiss', 'eval', 'hclaim', 'leaderboard', 'tr', 'send', 'q', 'reels', 'sips', 'sticker', 'stat', 'reqchara', 'valentine', 'start', 'jackpot', 'joinlog', 'massage', 'bc', 'fav', 'mongobg', 'zyro', 'logo', 'upload', 'guess', 'expired', 'harem', 'reqchar', 'update', 'upscale', 'sudo', 'rank', 'run']
+[18-Apr-25 11:22:05 - INFO] - TEAMZYRO.modules - 𝐀𝐥𝐥 𝐅𝐞𝐚𝐭𝐮𝐫𝐞𝐬 𝐋𝐨𝐚𝐝𝐞𝐝 𝐁𝐚𝐛𝐲🥳...
+[18-Apr-25 11:22:48 - INFO] - TEAMZYRO.modules - Modules to load: ['check', 'rarity', 'balance', 'gen', 'ping', 'inlinequery', 'sell', 'top', 'stfind', 'word', 'kiss', 'eval', 'hclaim', 'leaderboard', 'tr', 'send', 'q', 'reels', 'sips', 'sticker', 'stat', 'reqchara', 'valentine', 'start', 'jackpot', 'joinlog', 'massage', 'bc', 'fav', 'mongobg', 'zyro', 'logo', 'upload', 'guess', 'expired', 'harem', 'reqchar', 'update', 'upscale', 'sudo', 'rank', 'run']
+[18-Apr-25 11:22:48 - INFO] - TEAMZYRO.modules - 𝐀𝐥𝐥 𝐅𝐞𝐚𝐭𝐮𝐫𝐞𝐬 𝐋𝐨𝐚𝐝𝐞𝐝 𝐁𝐚𝐛𝐲🥳...
+[18-Apr-25 11:32:33 - INFO] - TEAMZYRO.modules - Modules to load: ['check', 'rarity', 'balance', 'gen', 'ping', 'inlinequery', 'sell', 'top', 'stfind', 'word', 'eval', 'hclaim', 'leaderboard', 'tr', 'send', 'q', 'reels', 'sips', 'sticker', 'stat', 'reqchara', 'valentine', 'start', 'joinlog', 'massage', 'bc', 'fav', 'mongobg', 'zyro', 'upload', 'guess', 'expired', 'harem', 'reqchar', 'update', 'upscale', 'sudo', 'rank', 'run']
+[18-Apr-25 11:32:33 - INFO] - TEAMZYRO.modules - 𝐀𝐥𝐥 𝐅𝐞𝐚𝐭𝐮𝐫𝐞𝐬 𝐋𝐨𝐚𝐝𝐞𝐝 𝐁𝐚𝐛𝐲🥳...
+[18-Apr-25 11:35:06 - INFO] - TEAMZYRO.modules - Modules to load: ['check', 'rarity', 'balance', 'gen', 'ping', 'inlinequery', 'sell', 'top', 'stfind', 'word', 'eval', 'hclaim', 'leaderboard', 'tr', 'send', 'q', 'reels', 'sips', 'sticker', 'stat', 'reqchara', 'valentine', 'start', 'joinlog', 'massage', 'bc', 'fav', 'mongobg', 'zyro', 'upload', 'guess', 'expired', 'harem', 'reqchar', 'update', 'upscale', 'sudo', 'rank', 'run']
+[18-Apr-25 11:35:06 - INFO] - TEAMZYRO.modules - 𝐀𝐥𝐥 𝐅𝐞𝐚𝐭𝐮𝐫𝐞𝐬 𝐋𝐨𝐚𝐝𝐞𝐝 𝐁𝐚𝐛𝐲🥳...
+[18-Apr-25 11:36:18 - INFO] - TEAMZYRO.modules - Modules to load: ['check', 'rarity', 'balance', 'gen', 'ping', 'inlinequery', 'sell', 'top', 'stfind', 'word', 'eval', 'hclaim', 'leaderboard', 'tr', 'send', 'q', 'reels', 'sips', 'sticker', 'stat', 'reqchara', 'valentine', 'start', 'joinlog', 'massage', 'bc', 'fav', 'mongobg', 'zyro', 'upload', 'guess', 'expired', 'harem', 'reqchar', 'update', 'upscale', 'sudo', 'rank', 'run']
+[18-Apr-25 11:36:18 - INFO] - TEAMZYRO.modules - 𝐀𝐥𝐥 𝐅𝐞𝐚𝐭𝐮𝐫𝐞𝐬 𝐋𝐨𝐚𝐝𝐞𝐝 𝐁𝐚𝐛𝐲🥳...
+[18-Apr-25 11:37:45 - INFO] - TEAMZYRO.modules - Modules to load: ['check', 'rarity', 'balance', 'gen', 'ping', 'inlinequery', 'sell', 'top', 'stfind', 'word', 'eval', 'hclaim', 'leaderboard', 'tr', 'send', 'q', 'reels', 'sips', 'sticker', 'stat', 'reqchara', 'valentine', 'start', 'joinlog', 'massage', 'bc', 'fav', 'mongobg', 'zyro', 'upload', 'guess', 'expired', 'harem', 'reqchar', 'update', 'upscale', 'sudo', 'rank', 'run']
+[18-Apr-25 11:37:45 - INFO] - TEAMZYRO.modules - 𝐀𝐥𝐥 𝐅𝐞𝐚𝐭𝐮𝐫𝐞𝐬 𝐋𝐨𝐚𝐝𝐞𝐝 𝐁𝐚𝐛𝐲🥳...
+[18-Apr-25 11:38:54 - INFO] - TEAMZYRO.modules - Modules to load: ['check', 'rarity', 'balance', 'gen', 'ping', 'inlinequery', 'sell', 'top', 'stfind', 'word', 'eval', 'hclaim', 'leaderboard', 'tr', 'send', 'q', 'reels', 'sips', 'sticker', 'stat', 'reqchara', 'valentine', 'start', 'joinlog', 'massage', 'bc', 'fav', 'mongobg', 'zyro', 'upload', 'guess', 'expired', 'harem', 'reqchar', 'update', 'upscale', 'sudo', 'rank', 'run']
+[18-Apr-25 11:38:54 - INFO] - TEAMZYRO.modules - 𝐀𝐥𝐥 𝐅𝐞𝐚𝐭𝐮𝐫𝐞𝐬 𝐋𝐨𝐚𝐝𝐞𝐝 𝐁𝐚𝐛𝐲🥳...
+[18-Apr-25 11:40:00 - INFO] - TEAMZYRO.modules - Modules to load: ['check', 'rarity', 'balance', 'gen', 'ping', 'inlinequery', 'sell', 'top', 'stfind', 'word', 'eval', 'hclaim', 'leaderboard', 'tr', 'send', 'q', 'reels', 'sips', 'sticker', 'stat', 'reqchara', 'valentine', 'start', 'joinlog', 'massage', 'bc', 'fav', 'mongobg', 'zyro', 'upload', 'guess', 'expired', 'harem', 'reqchar', 'update', 'upscale', 'sudo', 'rank', 'run']
+[18-Apr-25 11:40:00 - INFO] - TEAMZYRO.modules - 𝐀𝐥𝐥 𝐅𝐞𝐚𝐭𝐮𝐫𝐞𝐬 𝐋𝐨𝐚𝐝𝐞𝐝 𝐁𝐚𝐛𝐲🥳...
